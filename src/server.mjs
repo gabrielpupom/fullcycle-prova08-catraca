@@ -1,3 +1,4 @@
+import { events } from './events.mjs'
 import { settle } from './sales.mjs'
 import { createServer } from 'node:http'
 import { randomUUID } from 'node:crypto'
@@ -86,5 +87,5 @@ export function createApp(db, handlers = []) {
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  createApp(openDb(process.env.DB_FILE)).listen(3080)
+  createApp(openDb(process.env.DB_FILE), [events]).listen(3080)
 }
