@@ -1,3 +1,4 @@
+import { settle } from './sales.mjs'
 import { createServer } from 'node:http'
 import { randomUUID } from 'node:crypto'
 import { pathToFileURL } from 'node:url'
@@ -30,7 +31,7 @@ function account({ db, path, method, form, html, redirect, res }, sid) {
 }
 
 export function createApp(db, handlers = []) {
-  return createServer(async (req,res) => {
+  const server = createServer(async (req,res) => {
     try {
       res.setHeader('Cache-Control','no-store')
       const path = new URL(req.url,'http://localhost').pathname
@@ -74,6 +75,14 @@ export function createApp(db, handlers = []) {
       res.end('Erro interno')
     }
   })
+
+  // Retoma pagamentos vencidos durante uma parada, mesmo sem tráfego HTTP.
+  server.on('listening', () => {
+    settle(db)
+    const timer = setInterval(() => settle(db), 200)
+    server.once('close', () => clearInterval(timer))
+  })
+  return server
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
