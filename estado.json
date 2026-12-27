@@ -12,15 +12,15 @@
     "relatorio": "docs/F03/relatorios/01.md"
   },
   "F04": {
-    "status": "pronta para iniciar",
-    "relatorio": null
+    "status": "concluída",
+    "relatorio": "docs/F04/relatorios/01.md"
   },
   "F05": {
-    "status": "pronta para iniciar",
-    "relatorio": null
+    "status": "concluída",
+    "relatorio": "docs/F05/relatorios/02.md"
   },
   "F06": {
-    "status": "pronta para iniciar",
-    "relatorio": null
+    "status": "concluída",
+    "relatorio": "docs/F06/relatorios/01.md"
   }
 }

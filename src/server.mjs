@@ -1,3 +1,6 @@
+import { partner } from './partner.mjs'
+import { shop } from './shop.mjs'
+import { operate, operations } from './operations.mjs'
 import { events } from './events.mjs'
 import { settle } from './sales.mjs'
 import { createServer } from 'node:http'
@@ -87,5 +90,6 @@ export function createApp(db, handlers = []) {
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  createApp(openDb(process.env.DB_FILE), [events]).listen(3080)
+  const manage = ctx => events({ ...ctx, operations })
+  createApp(openDb(process.env.DB_FILE), [partner, shop, operate, manage]).listen(3080)
 }
