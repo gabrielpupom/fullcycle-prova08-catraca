@@ -4,23 +4,23 @@
     "relatorio": "docs/F01/relatorios/01.md"
   },
   "F02": {
-    "status": "em implementação",
-    "relatorio": null
+    "status": "concluída",
+    "relatorio": "docs/F02/relatorios/01.md"
   },
   "F03": {
-    "status": "em avaliação",
-    "relatorio": null
+    "status": "concluída",
+    "relatorio": "docs/F03/relatorios/01.md"
   },
   "F04": {
-    "status": "planejada",
+    "status": "pronta para iniciar",
     "relatorio": null
   },
   "F05": {
-    "status": "planejada",
+    "status": "pronta para iniciar",
     "relatorio": null
   },
   "F06": {
-    "status": "planejada",
+    "status": "pronta para iniciar",
     "relatorio": null
   }
 }
