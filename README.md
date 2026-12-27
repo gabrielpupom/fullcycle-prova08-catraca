@@ -30,7 +30,7 @@ Cada pasta contém spec.md, plano.md e contrato.md. As avaliações entram em re
 
 [F01 Identidade](docs/F01) · [F02 Eventos](docs/F02) · [F03 Reservas](docs/F03) · [F04 Parceiros](docs/F04) · [F05 Vitrine](docs/F05) · [F06 Operação](docs/F06)
 
-PRs da wave 2 em preparação.
+Wave 2 em paralelo • [F02 Gestão de eventos](https://github.com/gabrielpupom/fullcycle-prova08-catraca/pull/2) e [F03 Reservas e gateway](https://github.com/gabrielpupom/fullcycle-prova08-catraca/pull/1).
 
 ## Decisões
 
