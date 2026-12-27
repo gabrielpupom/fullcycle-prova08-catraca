@@ -124,7 +124,7 @@ export function shop(ctx) {
   }
 
   const eventId = buyMatch[1]
-  const cardNumber = String(form.cardNumber ?? '').trim()
+  const cardNumber = form.cardNumber
   const result = purchase(db, {
     eventId,
     buyerEmail: user.email,

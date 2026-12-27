@@ -201,7 +201,7 @@ test('T4 (EX3): rejeita cartão inválido, exibe pendente antes de settle, confi
   const evDecline = insertEvent({ name: 'Show Recusado', capacity: 1, priceCents: 4000 })
 
   // Cartão inválido não grava e não ecoa número
-  for (const bad of ['', '1234', '411111111111abcd', '41111111111111119']) {
+  for (const bad of ['', '1234', '411111111111abcd', '41111111111111119', ' 4000000000000001', '4000000000000001 ']) {
     const res = await request(`/comprar/${evApprove}`, cookieP, { cardNumber: bad })
     assert.equal(res.status, 422)
     const body = await res.text()
